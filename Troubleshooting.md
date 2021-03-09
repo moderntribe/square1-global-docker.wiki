@@ -10,6 +10,6 @@ ERROR: for dns-external  Cannot start service dns-external: driver failed progra
 
 Run the following command to fix it:
 
-```bash
+```Bash
 curl -s -L https://gist.github.com/defunctl/525a6666ab211c7bfa2acd66063efe00/raw/60c24a08c792e32bae97dae4e91c607358c95561/docker-compose.override.yml -o ~/.config/squareone/global/docker-compose.override.yml && so global:stop-all && so global:start
 ```
