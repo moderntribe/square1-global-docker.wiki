@@ -15,3 +15,15 @@ curl -s -L https://gist.github.com/defunctl/525a6666ab211c7bfa2acd66063efe00/raw
 ```
 
 The fix allows the `dns-external` container to bind any ports available on the host and still appears to resolve internal `.tribe` addresses.
+
+
+### [UnexpectedValueException] Your github oauth token for github.com contains invalid characters: "ghp_xxxxxxxxxxxxxxxxxxx"
+
+GitHub changed their token format, so you need to rebuild your docker image to get the latest version composer's v1 branch.
+
+> WARNING: This removes all your docker containers and volumes and they will be rebuilt when you start projects again. Be careful if you use docker for anything outside of Modern Tribe.
+
+`so global:stop-all && docker system prune --all --force --volumes`
+
+Then start your project as normal with `so start`.
+                                                                                    
