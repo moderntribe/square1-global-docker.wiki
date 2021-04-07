@@ -19,7 +19,7 @@ The fix allows the `dns-external` container to bind any ports available on the h
 
 ### [UnexpectedValueException] Your github oauth token for github.com contains invalid characters: "ghp_xxxxxxxxxxxxxxxxxxx"
 
-GitHub changed their token format, so you need to rebuild your docker image to get the latest version composer's v1 branch.
+GitHub changed their token format, so you need to rebuild your docker image to get the latest version of composer's v1 branch.
 
 > WARNING: This removes all your docker containers and volumes and they will be rebuilt when you start projects again. Be careful if you use docker for anything outside of Modern Tribe.
 
