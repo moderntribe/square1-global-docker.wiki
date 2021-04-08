@@ -21,9 +21,5 @@ The fix allows the `dns-external` container to bind any ports available on the h
 
 GitHub changed their token format, so you need to rebuild your docker image to get the latest version of composer's v1 branch.
 
-> WARNING: This removes all your docker containers and volumes and they will be rebuilt when you start projects again. Be careful if you use docker for anything outside of Modern Tribe.
-
-`so global:stop-all && docker system prune --all --force --volumes`
-
-Then start your project as normal with `so start`.
+See the notes in this PR: https://github.com/moderntribe/square-one/pull/695
                                                                                     
