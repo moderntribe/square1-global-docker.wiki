@@ -22,4 +22,13 @@ The fix allows the `dns-external` container to bind any ports available on the h
 GitHub changed their token format, so you need to rebuild your docker image to get the latest version of composer's v1 branch.
 
 See the notes in this PR: https://github.com/moderntribe/square-one/pull/695
+
+### Docker Compose is now in the Docker CLI, try `docker compose up`
+
+Create a `~/.config/squareone/squareone.yml` file and place the following in it:
+
+```yaml
+docker:
+  compose-binary: "docker compose"
+```
                                                                                     
