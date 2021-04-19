@@ -25,6 +25,8 @@ See the notes in this PR: https://github.com/moderntribe/square-one/pull/695
 
 ### Docker Compose is now in the Docker CLI, try `docker compose up`
 
+> Note: this is an experimental docker feature and you should only switch over to test it.
+
 If you receive this notice when starting a project, you can get rid of it by createing a `~/.config/squareone/squareone.yml` file and placing the following in it:
 
 ```yaml
