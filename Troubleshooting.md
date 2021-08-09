@@ -33,4 +33,12 @@ You can safely ignore this warning for now, as it's not yet feature complete. Ho
 docker:
   compose-binary: "docker compose"
 ```
+
+### ERROR: Can't find a suitable configuration file in this directory or any parent. Are you in the right directory?
+
+`Supported filenames: docker-compose.yml, docker-compose.yaml`
+
+This happens on old versions of Ubuntu or WSL where the `docker-compose` binary is out of date and was installed with apt.
+
+Follow the instructions under the `Linux` tab to upgrade to the most recent version: https://docs.docker.com/compose/install/#install-compose
                                                                                     
