@@ -38,9 +38,15 @@ docker:
 
 `Supported filenames: docker-compose.yml, docker-compose.yaml`
 
-Affected: Linux and WSL (Windows Subsystem for Linux)
+Affected: Linux and WSL (Windows Subsystem for Linux) and OSX.
 
 This happens on old versions of Ubuntu or WSL where the `docker-compose` binary is out of date.
 
+**Linux/WSL**
+
 Follow the instructions under the `Linux` tab to upgrade to the most recent version: https://docs.docker.com/compose/install/#install-compose
+
+**macOS**
+
+Download the latest version of Docker for Desktop here: https://docs.docker.com/desktop/mac/release-notes/
                                                                                     
