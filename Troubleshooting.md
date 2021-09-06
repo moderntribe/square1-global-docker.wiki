@@ -42,11 +42,21 @@ Affected: Linux and WSL (Windows Subsystem for Linux) and macOS.
 
 This happens on old versions of Ubuntu or WSL where the `docker-compose` binary is out of date.
 
-**Linux/WSL**
+**Debian Linux/WSL**
 
 Follow the instructions under the `Linux` tab to upgrade to the most recent version: https://docs.docker.com/compose/install/#install-compose
 
 **macOS**
 
 Download the latest version of Docker for Desktop here: https://docs.docker.com/desktop/mac/release-notes/
+
+**Arch/Manjaro**
+
+1. `so global:stop-all`
+1. `sudo pamac remove docker-compose`
+1. `rm -rf ~/.local/bin/docker-compose` (don't worry if this says file not found)
+1. `sudo pamac install docker-compose-bin`
+1. `docker network prune`
+
+Check you don't have a docker-compose binary in `~/.local/bin/docker-compose`, i
                                                                                     
