@@ -38,7 +38,7 @@ docker:
 
 `Supported filenames: docker-compose.yml, docker-compose.yaml`
 
-Affected: Linux and WSL (Windows Subsystem for Linux) and macOS.
+**Affected Systems:** Linux and WSL (Windows Subsystem for Linux) and macOS.
 
 This happens on old versions of Ubuntu or WSL where the `docker-compose` binary is out of date.
 
@@ -60,7 +60,7 @@ Download the latest version of Docker for Desktop here: https://docs.docker.com/
 
 ### WARN[0000] network proxy: network.external.name is deprecated in favor of network.name read /dev/stderr: bad file descriptor
 
-**macOS**
+**Affected Systems:** macOS
 
 Disable Docker Compose V2 and restart the docker application.
 
