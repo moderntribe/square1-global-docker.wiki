@@ -57,4 +57,14 @@ Download the latest version of Docker for Desktop here: https://docs.docker.com/
 1. `rm -rf ~/.local/bin/docker-compose` (don't worry if this says file not found)
 1. `sudo pamac install docker-compose-bin`
 1. `docker network prune`
+
+### WARN[0000] network proxy: network.external.name is deprecated in favor of network.name read /dev/stderr: bad file descriptor
+
+**macOS**
+
+Disable Docker Compose V2 and restart the docker application.
+
+http://p.tri.be/f89Q1y
+
+
                                                                                     
