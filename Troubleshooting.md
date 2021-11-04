@@ -66,5 +66,13 @@ Disable Docker Compose V2 and restart the docker application.
 
 http://p.tri.be/f89Q1y
 
+### Composer keeps asking for a new Github personal access token
+
+1. delete all project specific `dev/docker/composer/auth.json` files
+1. delete `~/.config/squareone/defaults/auth.json`
+1. Start up any square-one project (without a `dev/docker/composer/auth.json`)
+1. Generate a new Personal Access Token with no expiration and enter it in when `so` asks you for it http://p.tri.be/kbVo5y
+
+Then, any time you start a project without a stored token `so` will automatically use the global one.
 
                                                                                     
