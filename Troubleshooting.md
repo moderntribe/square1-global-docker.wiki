@@ -75,4 +75,8 @@ http://p.tri.be/f89Q1y
 
 Then, any time you start a project without a stored token `so` will automatically use the global one.
 
+### [ErrorException] file_put_contents(/application/.composer/auth.json): failed to open stream: No such file or directory 
+
+Upgrade Docker Desktop to 4.x https://www.docker.com/products/docker-desktop
+
                                                                                     
