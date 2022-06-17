@@ -79,4 +79,27 @@ Then, any time you start a project without a stored token `so` will automaticall
 
 Upgrade Docker Desktop to 4.x https://www.docker.com/products/docker-desktop
 
+### Errors running webdriver tests on Arm Macs (M1, et al) 
+```
+[Facebook\WebDriver\Exception\UnknownErrorException] unknown error: Chrome failed to start: crashed.
+  (unknown error: DevToolsActivePort file doesn't exist)
+  (The process started from chrome location /usr/bin/google-chrome is no longer running, so ChromeDriver is assuming that Chrome has crashed.)
+Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:25:53'
+System info: host: 'dfd823aa02dc', ip: '172.20.10.4', os.name: 'Linux', os.arch: 'amd64', os.version: '5.10.104-linuxkit', java.version: '1.8.0_292'
+Driver info: driver.version: unknown
+```
+
+This is due to the selenium docker image not being ARM compatible. The easiest current fix is to add a `docker-compose.override.yml` file in each project that points the chrome container as the ARM-specific images. The contents of the override file should contain:
+```
+x-chrome: &chrome
+  image: seleniarm/standalone-chromium:latest
+  volumes:
+    - '/dev/shm:/dev/shm'
+  ports:
+    - 4444
+
+services:
+  chrome:
+    <<: *chrome
+```
                                                                                     
